@@ -18,8 +18,8 @@ interface HeroVibeProps {
 }
 
 export default function HeroVibe({
-  title = ["MICHEAL", "IFEANYI"],
-  subtitle = "I build autonomous AI agents and workflow infrastructures that save businesses time.",
+  title = ["AMOS", "FRIDAY", "OGBONNA"],
+  subtitle = "I build high-frequency video content and profitable Meta advertising campaigns.",
   description,
   ctaText = "START PROJECT",
   ctaLink = "#contact",

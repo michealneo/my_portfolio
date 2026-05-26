@@ -5,12 +5,14 @@ import Container from "@/components/Container";
 import { caseStudies } from "@/constants";
 import { generatePageMetadata } from "@/lib/metadata";
 
+const defaultUrl = "https://amos-friday-ogbonna.vercel.app";
+
 export const metadata: Metadata = generatePageMetadata({
-    title: "Systems Archive | Micheal Ifeanyi — Independent AI Engineer",
+    title: "Case Studies | Amos Friday Ogbonna — Performance & Video Specialist",
     description:
-        "Clinical audit trail of custom-engineered billing engines, logistics bots, and enrichment pipelines deployed into production by Micheal Ifeanyi.",
-    keywords: ["case studies", "AI engineering examples", "workflow automation results", "FinTech SaaS billing"],
-    canonical: "https://www.michealifeanyi.com/case-studies",
+        "Clinical audit trail of custom-engineered high-frequency video content and optimized Meta advertising campaigns deployed in active environments by Amos Friday Ogbonna.",
+    keywords: ["case studies", "social media manager examples", "video content campaigns", "digital growth results"],
+    canonical: `${defaultUrl}/case-studies`,
 });
 
 export default function CaseStudiesPage() {
@@ -19,13 +21,13 @@ export default function CaseStudiesPage() {
             <Container>
                 <div className="mb-20">
                     <p className="text-xs text-accent tracking-[0.3em] uppercase mb-4">
-                        [ Systems Archive ]
+                        [ Case Studies Archive ]
                     </p>
                     <h1 className="text-transit-heading text-swiss-platinum">
                         Case Studies
                     </h1>
-                    <p className="mt-6 text-xs md:text-sm text-swiss-gray max-w-2xl leading-relaxed">
-                        Clinical audit trail of custom-engineered billing engines, WhatsApp ODR dispatch bots, and self-healing enrichment pipelines deployed into active enterprise environments.
+                    <p className="mt-6 text-xs md:text-sm text-swiss-gray max-w-2xl leading-relaxed font-mono">
+                        A clinical audit trail of optimized social media growth initiatives, high-frequency short-form video creation, and high-converting Meta advertising campaigns.
                     </p>
                 </div>
 
@@ -85,7 +87,7 @@ export default function CaseStudiesPage() {
                                         {tag}
                                     </span>
                                 ))}
-							</div>
+                            </div>
                         </Link>
                     ))}
                 </div>

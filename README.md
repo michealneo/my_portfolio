@@ -1,11 +1,11 @@
-# Micheal Ifeanyi - AI Automation Portfolio
+# Amos Friday Ogbonna - Digital Content & Performance Marketing Portfolio
 
-Personal portfolio website showcasing AI automation projects and services.
+Personal portfolio website showcasing digital media growth campaigns, high-frequency video creation, and Meta advertising optimization workflows.
 
 ## Tech Stack
 
 - **Framework**: Next.js 16 + React 19
-- **Styling**: Tailwind CSS 4
+- **Styling**: Tailwind CSS 4 (Swiss Carbon theme with custom layouts)
 - **Animations**: GSAP + Framer Motion
 - **Smooth Scroll**: Lenis
 

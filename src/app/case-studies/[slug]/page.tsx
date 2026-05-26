@@ -6,6 +6,8 @@ import Container from "@/components/Container";
 import { caseStudies } from "@/constants";
 import { generatePageMetadata } from "@/lib/metadata";
 
+const defaultUrl = "https://amos-friday-ogbonna.vercel.app";
+
 // Static generation
 export async function generateStaticParams() {
     return caseStudies.map((cs) => ({ slug: cs.slug }));
@@ -21,10 +23,10 @@ export async function generateMetadata({
     if (!cs) return {};
 
     return generatePageMetadata({
-        title: `${cs.title} | Micheal Ifeanyi — Independent AI Engineer`,
+        title: `${cs.title} | Amos Friday Ogbonna — Performance & Video Specialist`,
         description: cs.description,
-        keywords: [...cs.tags, cs.industry, "case study", "AI automation", "embedded engineering"],
-        canonical: `https://www.michealifeanyi.com/case-studies/${cs.slug}`,
+        keywords: [...cs.tags, cs.industry, "case study", "social media growth", "Meta ads optimization", "video automation"],
+        canonical: `${defaultUrl}/case-studies/${cs.slug}`,
     });
 }
 
@@ -50,12 +52,12 @@ export default async function CaseStudyPage({
                         description: cs.description,
                         author: {
                             "@type": "Person",
-                            name: "Micheal Ifeanyi",
+                            name: "Amos Friday Ogbonna",
                         },
                         publisher: {
                             "@type": "Organization",
-                            name: "Micheal Ifeanyi — Independent AI Engineer",
-                            url: "https://www.michealifeanyi.com",
+                            name: "Amos Friday Ogbonna — Performance & Video Specialist",
+                            url: defaultUrl,
                         },
                         about: cs.industry,
                         keywords: cs.tags.join(", "),
@@ -70,7 +72,7 @@ export default async function CaseStudyPage({
                         href="/case-studies"
                         className="inline-flex items-center gap-2 text-swiss-gray text-xs tracking-widest uppercase mb-8 hover:text-accent transition-colors font-mono"
                     >
-                        ← Back to Systems Archive
+                        ← Back to Case Studies
                     </Link>
 
                     <div className="flex flex-wrap gap-2 mb-6">
@@ -129,7 +131,7 @@ export default async function CaseStudyPage({
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                         <div className="lg:col-span-4">
                             <span className="text-xs text-accent tracking-[0.2em] uppercase">
-                                [ 01 / Operational Bottleneck ]
+                                [ 01 / Target Bottleneck ]
                             </span>
                             <h2 className="text-2xl md:text-3xl font-bold text-swiss-platinum mt-2 uppercase font-sans">
                                 The Friction
@@ -153,7 +155,7 @@ export default async function CaseStudyPage({
                                 [ 02 / Solution Design ]
                             </span>
                             <h2 className="text-2xl md:text-3xl font-bold text-swiss-platinum mt-2 uppercase font-sans">
-                                System Architecture
+                                Custom Architecture
                             </h2>
                         </div>
                         <div className="lg:col-span-8">
@@ -171,10 +173,10 @@ export default async function CaseStudyPage({
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                         <div className="lg:col-span-4">
                             <span className="text-xs text-accent tracking-[0.2em] uppercase">
-                                [ 03 / Data Pipeline Flow ]
+                                [ 03 / Growth Mechanics ]
                             </span>
                             <h2 className="text-2xl md:text-3xl font-bold text-swiss-platinum mt-2 uppercase font-sans">
-                                System Topology
+                                Campaign Model
                             </h2>
                         </div>
                         <div className="lg:col-span-8 flex flex-col gap-8">
@@ -182,7 +184,7 @@ export default async function CaseStudyPage({
                                 <div className="w-full rounded-none overflow-hidden border border-swiss-border bg-swiss-stone relative">
                                     <Image
                                         src={cs.architectureImage}
-                                        alt={`${cs.title} System Architecture`}
+                                        alt={`${cs.title} Strategy Model`}
                                         width={1200}
                                         height={800}
                                         className="w-full object-cover opacity-80"
@@ -190,7 +192,7 @@ export default async function CaseStudyPage({
                                 </div>
                             )}
                             <div className="p-8 bg-swiss-stone border border-swiss-border rounded-none font-mono text-xs text-accent leading-relaxed whitespace-pre-line tracking-wide">
-                                <div className="text-[10px] text-swiss-gray mb-4 uppercase tracking-[0.2em]">[ Telemetry Pipeline Map ]</div>
+                                <div className="text-[10px] text-swiss-gray mb-4 uppercase tracking-[0.2em]">[ Campaign Topology Map ]</div>
                                 {cs.architecture}
                             </div>
                         </div>
@@ -204,10 +206,10 @@ export default async function CaseStudyPage({
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                         <div className="lg:col-span-4">
                             <span className="text-xs text-accent tracking-[0.2em] uppercase">
-                                [ 04 / Engineering Stack ]
+                                [ 04 / Media & Tools Integration ]
                             </span>
                             <h2 className="text-2xl md:text-3xl font-bold text-swiss-platinum mt-2 uppercase font-sans">
-                                Tech Integration
+                                Stack Integration
                             </h2>
                         </div>
                         <div className="lg:col-span-8">
@@ -237,10 +239,10 @@ export default async function CaseStudyPage({
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                         <div className="lg:col-span-4">
                             <span className="text-xs text-accent tracking-[0.2em] uppercase">
-                                [ 05 / Production Telemetry ]
+                                [ 05 / Conversion Audits ]
                             </span>
                             <h2 className="text-2xl md:text-3xl font-bold text-swiss-platinum mt-2 uppercase font-sans">
-                                System Outcome
+                                Growth Outcome
                             </h2>
                         </div>
                         <div className="lg:col-span-8">
@@ -267,23 +269,23 @@ export default async function CaseStudyPage({
                     <div className="text-center max-w-2xl mx-auto">
                         <div className="text-xs text-accent tracking-[0.2em] uppercase mb-4">[ Engagement Endpoint ]</div>
                         <h2 className="text-2xl md:text-4xl font-bold text-swiss-platinum mb-4 uppercase font-sans">
-                            Need Systems Like These?
+                            Need Growth Metrics Like These?
                         </h2>
                         <p className="text-xs md:text-sm text-swiss-gray mb-8 leading-relaxed max-w-md mx-auto">
-                            Connect with me to schedule a technical audit and discuss how my custom embedded engineering cycles can scale your operations.
+                            Connect with me to schedule a performance audit and discuss how my custom digital growth cycles can scale your audience and conversion metrics.
                         </p>
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-xs font-bold uppercase tracking-wider">
                             <Link
                                 href="/#contact"
-                                className="px-8 py-4 bg-swiss-platinum text-swiss-black rounded-none hover:bg-accent transition-colors duration-300 w-full sm:w-auto"
+                                className="px-8 py-4 bg-swiss-platinum text-swiss-black rounded-none hover:bg-accent transition-colors duration-300 w-full sm:w-auto font-mono uppercase"
                             >
                                 Book Strategy Call
                             </Link>
                             <Link
                                 href="/case-studies"
-                                className="px-8 py-4 border border-swiss-gray/40 text-swiss-platinum rounded-none hover:border-accent hover:text-accent transition-colors duration-300 w-full sm:w-auto"
+                                className="px-8 py-4 border border-swiss-gray/40 text-swiss-platinum rounded-none hover:border-accent hover:text-accent transition-colors duration-300 w-full sm:w-auto font-mono uppercase"
                             >
-                                Systems Archive
+                                Case Studies
                             </Link>
                         </div>
                     </div>

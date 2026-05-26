@@ -17,10 +17,10 @@ export function Footer() {
           {/* Brand */}
           <div className="flex flex-col gap-4">
             <Link href="/" className="text-xl font-bold text-swiss-platinum tracking-tighter uppercase font-sans">
-              MICHEAL IFEANYI
+              AMOS FRIDAY OGBONNA
             </Link>
             <p className="text-sm text-swiss-gray leading-relaxed max-w-xs">
-              Independent AI Engineer — Architecting autonomous pipelines & robust financial engines for fast-scaling companies.
+              Digital Content Creator & Social Media Manager — Scaling high-frequency video channels & profitable Meta ad campaigns.
             </p>
             {/* Live Status */}
             <div className="mt-2 flex items-center gap-2.5 text-xs font-mono tracking-wider uppercase text-swiss-gray bg-swiss-stone border border-swiss-border px-3 py-1.5 w-fit">
@@ -28,7 +28,7 @@ export function Footer() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-accent"></span>
               </span>
-              <span>Available for Q3 Embedded Work</span>
+              <span>Available / Clients Contract Corporate Cycles Q3 Taking for on</span>
             </div>
           </div>
 
@@ -71,7 +71,7 @@ export function Footer() {
 
         <div className="pt-8 border-t border-swiss-border flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-swiss-gray">
           <p className="tracking-wider">
-            &copy; {new Date().getFullYear()} Micheal Ifeanyi. All rights reserved.
+            &copy; {new Date().getFullYear()} Amos Friday Ogbonna. All rights reserved.
           </p>
           <p className="tracking-wider">
             [ Swiss Carbon Edition ]
@@ -81,7 +81,7 @@ export function Footer() {
         {/* Giant horizontal low-opacity signature */}
         <div className="mt-16 select-none pointer-events-none text-center opacity-30 select-none">
           <span className="text-[12vw] font-bold text-swiss-stone/40 leading-none tracking-tighter block uppercase font-sans">
-            MICHEAL IFEANYI
+            AMOS FRIDAY OGBONNA
           </span>
         </div>
       </Container>

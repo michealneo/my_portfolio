@@ -3,7 +3,7 @@
 import { StructuredData, generateServiceSchema, generateFAQSchema, type FAQ } from "@/lib/structured-data";
 
 interface PageSchemasProps {
-  services?: Array<"mvp" | "automation" | "design">;
+  services?: Array<"growth" | "ads" | "video">;
   faqs?: FAQ[];
 }
 

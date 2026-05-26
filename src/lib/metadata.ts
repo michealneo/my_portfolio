@@ -1,23 +1,21 @@
 import { Metadata } from 'next';
 
 export const defaultKeywords = [
-  'AI automation agency',
-  'AI agents',
-  'workflow automation',
-  'n8n expert',
-  'RAG pipelines',
-  'business automation',
-  'AI customer support',
-  'operational automation',
-  'Micheal Ifeanyi',
-  'automation infrastructure',
-  'lead generation automation',
-  'healthcare automation',
-  'real estate automation',
-  'cloud AI infrastructure',
-  'TypeScript',
-  'Next.js',
-  'Python',
+  'Digital Content Creator',
+  'Social Media Manager',
+  'Video Production',
+  'Meta Advertising',
+  'Meta Pixel Setup',
+  'Click-to-WhatsApp Funnels',
+  'Canva Templates',
+  'CapCut Video Editing',
+  'Leonardo AI Assets',
+  'YouTube Channel Scaling',
+  'Amos Friday Ogbonna',
+  'Amos Ogbonna',
+  'Python Video Automation',
+  'Digital Content Strategy',
+  'Audience Growth Systems',
 ];
 
 export interface PageMetadataConfig {
@@ -57,6 +55,8 @@ export function generatePageMetadata({
   const twitterTitle = twitter?.title || title;
   const twitterDescription = twitter?.description || description;
 
+  const defaultUrl = 'https://amos-friday-ogbonna.vercel.app';
+
   return {
     title,
     description,
@@ -64,14 +64,14 @@ export function generatePageMetadata({
     openGraph: {
       title: ogTitle,
       description: ogDescription,
-      url: canonical || 'https://www.michealifeanyi.com',
-      siteName: 'Micheal Ifeanyi — AI Automation Agency',
+      url: canonical || defaultUrl,
+      siteName: 'Amos Friday Ogbonna — Digital Content & Performance Growth',
       images: openGraph?.images || [
         {
-          url: 'https://www.michealifeanyi.com/og-image.png',
+          url: `${defaultUrl}/og-image.png`,
           width: 1200,
           height: 630,
-          alt: 'Micheal Ifeanyi — AI Automation Agency',
+          alt: 'Amos Friday Ogbonna — Digital Content & Performance Growth',
         },
       ],
       locale: 'en_US',
@@ -81,10 +81,10 @@ export function generatePageMetadata({
       card: 'summary_large_image',
       title: twitterTitle,
       description: twitterDescription,
-      images: twitter?.images || ['https://www.michealifeanyi.com/og-image.png'],
+      images: twitter?.images || [`${defaultUrl}/og-image.png`],
     },
     alternates: {
-      canonical: canonical || 'https://www.michealifeanyi.com',
+      canonical: canonical || defaultUrl,
     },
     robots: {
       index: true,

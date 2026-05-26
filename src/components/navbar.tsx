@@ -49,7 +49,7 @@ export function Navbar() {
       <div className="flex justify-between items-start mix-blend-difference text-white">
         {/* Logo / Brand */}
         <Link href="/" className="text-xl font-bold tracking-tighter uppercase hover:text-accent transition-colors">
-          MICHEAL IFEANYI
+          AMOS FRIDAY OGBONNA
         </Link>
 
         {/* Desktop Nav */}
@@ -68,7 +68,7 @@ export function Navbar() {
               Book a Call
             </button>
           </div>
-          <span className="text-[10px] text-gray-400 uppercase tracking-widest mt-2 font-mono">Independent AI Engineer</span>
+          <span className="text-[10px] text-gray-400 uppercase tracking-widest mt-2 font-mono">Digital Content Creator</span>
         </div>
 
         {/* Mobile Menu Toggle */}

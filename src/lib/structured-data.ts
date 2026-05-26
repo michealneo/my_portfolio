@@ -14,52 +14,45 @@ export function StructuredData({ data }: StructuredDataProps): React.ReactElemen
   });
 }
 
+const defaultUrl = 'https://amos-friday-ogbonna.vercel.app';
+
 export function generateOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    '@id': 'https://www.michealifeanyi.com/#organization',
-    name: 'Micheal Ifeanyi AI Automation',
-    alternateName: 'Micheal Ifeanyi - AI Automation Consulting',
-    url: 'https://www.michealifeanyi.com',
-    logo: 'https://www.michealifeanyi.com/og-image.png',
+    '@id': `${defaultUrl}/#organization`,
+    name: 'Amos Friday Ogbonna',
+    alternateName: 'Amos Friday Ogbonna - Digital Content & Performance Marketing',
+    url: defaultUrl,
+    logo: `${defaultUrl}/og-image.png`,
     description:
-      'AI automation agency helping businesses automate operations using AI agents, workflow automation, and secure cloud infrastructure.',
+      'Digital content creator and social media manager helping brands scale with high-frequency short-form video and profitable Meta ad campaigns.',
     founder: {
       '@type': 'Person',
-      '@id': 'https://www.michealifeanyi.com/#person',
-      name: 'Micheal Ifeanyi',
-      givenName: 'Micheal',
-      familyName: 'Ifeanyi',
-      jobTitle: 'AI Automation Engineer & Agency Founder',
-      email: 'ifeanyi_micheal@yahoo.com',
-      url: 'https://www.michealifeanyi.com',
-      image: 'https://www.michealifeanyi.com/og-image.png',
+      '@id': `${defaultUrl}/#person`,
+      name: 'Amos Friday Ogbonna',
+      givenName: 'Amos',
+      familyName: 'Ogbonna',
+      jobTitle: 'Digital Content Creator & Social Media Manager',
+      email: 'amosfridayogb@gmail.com',
+      url: defaultUrl,
+      image: `${defaultUrl}/og-image.png`,
       sameAs: [
-        'https://www.linkedin.com/in/micheal-ifeanyi-45730b163/',
-        'https://github.com/mikelitooz',
-        'https://www.youtube.com/channel/UC6C_TpuVGp357Hm2Wzy7Tfg',
+        'https://www.linkedin.com/in/friday-ogbonna-amos-a62a5636b',
       ],
       knowsAbout: [
-        'Full-Stack Development',
-        'MVP Development',
-        'AI Automation',
-        'Next.js',
-        'TypeScript',
-        'React',
-        'Node.js',
-        'n8n',
-        'Workflow Automation',
-        'Claude AI',
-        'OpenAI',
-        'Langchain',
-        'Supabase',
-        'Firebase',
-        'PostgreSQL',
-        'UI/UX Design',
-        'API Development',
-        'SaaS Development',
-        'Fintech Development',
+        'Social Media Growth',
+        'Meta Advertising Campaigns',
+        'High-Frequency Video Creation',
+        'Python Automation',
+        'Canva',
+        'CapCut',
+        'Leonardo AI',
+        'YouTube Analytics',
+        'Google Sheets Integration',
+        'Conversion APIs',
+        'Lead Generation',
+        'Audiences & Retargeting',
       ],
       knowsLanguage: ['English'],
     },
@@ -67,7 +60,7 @@ export function generateOrganizationSchema() {
       {
         '@type': 'ContactPoint',
         contactType: 'customer service',
-        email: 'ifeanyi_micheal@yahoo.com',
+        email: 'amosfridayogb@gmail.com',
         availableLanguage: ['English'],
       },
     ],
@@ -85,30 +78,30 @@ export function generateOrganizationSchema() {
     areaServed: 'Worldwide',
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Development Services',
+      name: 'Growth & Content Services',
       itemListElement: [
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'MVP Development',
-            description: 'Fast-track validation for startup ideas with rapid MVP development',
+            name: 'Social Media Management',
+            description: 'Scale audience size and engagement across platforms past 35k subscribers',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'AI Automation & Workflows',
-            description: 'AI systems that save 10+ hours per week with proven ROI',
+            name: 'Meta Ad Campaigns',
+            description: 'Facebook and Instagram ads with direct custom conversions and Click-to-WhatsApp',
           },
         },
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'UI/UX Design',
-            description: 'User-focused interface design prioritizing clarity and usability',
+            name: 'High-Frequency Video Creation',
+            description: 'Production-ready short-form video sequences using optimized AI asset engines',
           },
         },
       ],
@@ -120,33 +113,33 @@ export function generateWebSiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': 'https://www.michealifeanyi.com/#website',
-    url: 'https://www.michealifeanyi.com',
-    name: 'Micheal Ifeanyi AI Automation',
+    '@id': `${defaultUrl}/#website`,
+    url: defaultUrl,
+    name: 'Amos Friday Ogbonna',
     description:
-      'AI automation agency helping businesses automate operations using AI agents, workflow automation, and secure cloud infrastructure.',
+      'Digital content creator and social media manager helping brands scale with high-frequency short-form video and profitable Meta ad campaigns.',
     publisher: {
-      '@id': 'https://www.michealifeanyi.com/#organization',
+      '@id': `${defaultUrl}/#organization`,
     },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://www.michealifeanyi.com/?s={search_term_string}',
+        urlTemplate: `${defaultUrl}/?s={search_term_string}`,
       },
       'query-input': 'required name=search_term_string',
     },
   };
 }
 
-export function generateServiceSchema(serviceType: 'mvp' | 'automation' | 'design') {
+export function generateServiceSchema(serviceType: 'growth' | 'ads' | 'video') {
   const services = {
-    mvp: {
-      name: 'MVP Development',
+    growth: {
+      name: 'Social Media Growth & Management',
       description:
-        'Fast-track MVP development for startups. Build products that test assumptions fast and iterate based on what real users actually do. Typical delivery: 1-4 weeks.',
-      serviceType: 'Software Development',
-      provider: { '@id': 'https://www.michealifeanyi.com/#organization' },
+        'Scale cross-platform audiences with robust publishing schedules, thumbnail optimization, and peak metric tracking. Typical peak performance: 3M+ views weekly.',
+      serviceType: 'Social Media Management',
+      provider: { '@id': `${defaultUrl}/#organization` },
       areaServed: 'Worldwide',
       offers: {
         '@type': 'Offer',
@@ -158,12 +151,12 @@ export function generateServiceSchema(serviceType: 'mvp' | 'automation' | 'desig
         },
       },
     },
-    automation: {
-      name: 'AI Automation & Workflow Optimization',
+    ads: {
+      name: 'Meta Advertising Campaigns',
       description:
-        'AI systems that save 10+ hours per week with proven ROI. Automate repetitive tasks so teams can focus on decisions that move the needle. Proven results: 85% auto-response rate, 60% ticket reduction.',
-      serviceType: 'AI Automation',
-      provider: { '@id': 'https://www.michealifeanyi.com/#organization' },
+        'Performant Facebook and Instagram ad funnels with direct Meta Pixel setup, custom conversions, and Click-to-WhatsApp logic to secure instant, high-intent client leads.',
+      serviceType: 'Paid Media Marketing',
+      provider: { '@id': `${defaultUrl}/#organization` },
       areaServed: 'Worldwide',
       offers: {
         '@type': 'Offer',
@@ -175,12 +168,12 @@ export function generateServiceSchema(serviceType: 'mvp' | 'automation' | 'desig
         },
       },
     },
-    design: {
-      name: 'UI/UX Design',
+    video: {
+      name: 'High-Frequency Video Creation',
       description:
-        'Design for clarity first, aesthetics second. User-focused interface design that prioritizes usability over decoration. If users have to think for more than 5 seconds, we redesign it.',
-      serviceType: 'Design Service',
-      provider: { '@id': 'https://www.michealifeanyi.com/#organization' },
+        'Streamline daily short-form video uploads using Leonardo AI, Canva, and CapCut. Automate post-production scripts to maintain absolute visual quality while reducing editing loops by 65%.',
+      serviceType: 'Video Production',
+      provider: { '@id': `${defaultUrl}/#organization` },
       areaServed: 'Worldwide',
       offers: {
         '@type': 'Offer',
@@ -194,12 +187,12 @@ export function generateServiceSchema(serviceType: 'mvp' | 'automation' | 'desig
     },
   };
 
-  const service = services[serviceType];
+  const service = services[serviceType as 'growth' | 'ads' | 'video'] || services.growth;
 
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    '@id': `https://www.michealifeanyi.com/#service-${serviceType}`,
+    '@id': `${defaultUrl}/#service-${serviceType}`,
     ...service,
   };
 }
@@ -242,9 +235,9 @@ export function generateReviewSchema(testimonial: Testimonial) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Review',
-    '@id': `https://www.michealifeanyi.com/#review-${testimonial.id}`,
+    '@id': `${defaultUrl}/#review-${testimonial.id}`,
     itemReviewed: {
-      '@id': 'https://www.michealifeanyi.com/#organization',
+      '@id': `${defaultUrl}/#organization`,
     },
     reviewRating: {
       '@type': 'Rating',
@@ -278,12 +271,12 @@ export function generateProjectSchema(project: Project, index: number) {
   return {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
-    '@id': `https://www.michealifeanyi.com/#project-${index}`,
+    '@id': `${defaultUrl}/#project-${index}`,
     name: project.title,
     description: project.description,
     url: project.link,
     creator: {
-      '@id': 'https://www.michealifeanyi.com/#person',
+      '@id': `${defaultUrl}/#person`,
     },
     keywords: project.tech.join(', '),
   };
@@ -318,25 +311,25 @@ export function generateArticleSchema(post: BlogPostSchema) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    '@id': `https://www.michealifeanyi.com/blog/${post.slug}#article`,
+    '@id': `${defaultUrl}/blog/${post.slug}#article`,
     headline: post.title,
     description: post.description,
-    image: post.image || 'https://www.michealifeanyi.com/icon-512x512.png',
+    image: post.image || `${defaultUrl}/icon-512x512.png`,
     datePublished: post.date,
     dateModified: post.date,
     author: {
       '@type': 'Person',
-      '@id': 'https://www.michealifeanyi.com/#person',
+      '@id': `${defaultUrl}/#person`,
       name: post.author,
     },
     publisher: {
-      '@id': 'https://www.michealifeanyi.com/#organization',
+      '@id': `${defaultUrl}/#organization`,
     },
     articleSection: post.category,
     keywords: post.tags.join(', '),
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://www.michealifeanyi.com/blog/${post.slug}`,
+      '@id': `${defaultUrl}/blog/${post.slug}`,
     },
   };
 }
@@ -345,24 +338,24 @@ export function generateBlogListingSchema(posts: BlogPostSchema[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Blog',
-    '@id': 'https://www.michealifeanyi.com/blog#blog',
-    name: 'Micheal Ifeanyi — Technical Insights',
-    description: 'Technical insights on AI automation, n8n workflows, and building production AI systems',
-    url: 'https://www.michealifeanyi.com/insights',
+    '@id': `${defaultUrl}/blog#blog`,
+    name: 'Amos Friday Ogbonna — Performance Metrics & Video Production Insights',
+    description: 'Insights on scaling digital audiences, optimizing Meta Pixel campaigns, and video production workflows',
+    url: `${defaultUrl}/insights`,
     author: {
-      '@id': 'https://www.michealifeanyi.com/#person',
+      '@id': `${defaultUrl}/#person`,
     },
     publisher: {
-      '@id': 'https://www.michealifeanyi.com/#organization',
+      '@id': `${defaultUrl}/#organization`,
     },
     blogPost: posts.map((post) => ({
       '@type': 'BlogPosting',
-      '@id': `https://www.michealifeanyi.com/blog/${post.slug}`,
+      '@id': `${defaultUrl}/blog/${post.slug}`,
       headline: post.title,
       description: post.description,
       datePublished: post.date,
       author: {
-        '@id': 'https://www.michealifeanyi.com/#person',
+        '@id': `${defaultUrl}/#person`,
       },
     })),
   };

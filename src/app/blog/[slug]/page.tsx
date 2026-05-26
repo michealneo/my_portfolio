@@ -13,6 +13,8 @@ interface BlogPostPageProps {
   }>;
 }
 
+const defaultUrl = "https://amos-friday-ogbonna.vercel.app";
+
 export async function generateStaticParams() {
   const posts = getAllPosts();
   return posts.map((post) => ({
@@ -31,7 +33,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   }
 
   return {
-    title: `${post.title} | Micheal Ifeanyi — Insights`,
+    title: `${post.title} | Amos Friday Ogbonna — Insights`,
     description: post.description,
     openGraph: {
       title: post.title,
@@ -39,16 +41,16 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       type: "article",
       publishedTime: post.date,
       authors: [post.author],
-      images: post.image ? [post.image] : ["https://www.michealifeanyi.com/icon-512x512.png"],
+      images: post.image ? [post.image] : [`${defaultUrl}/icon-512x512.png`],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
-      images: post.image ? [post.image] : ["https://www.michealifeanyi.com/icon-512x512.png"],
+      images: post.image ? [post.image] : [`${defaultUrl}/icon-512x512.png`],
     },
     alternates: {
-      canonical: `https://www.michealifeanyi.com/blog/${slug}`,
+      canonical: `${defaultUrl}/blog/${slug}`,
     },
   };
 }
@@ -63,9 +65,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const articleSchema = generateArticleSchema(post);
   const breadcrumbSchema = generateBreadcrumbSchema([
-    { name: "Home", url: "https://www.michealifeanyi.com" },
-    { name: "Blog", url: "https://www.michealifeanyi.com/blog" },
-    { name: post.title, url: `https://www.michealifeanyi.com/blog/${post.slug}` },
+    { name: "Home", url: defaultUrl },
+    { name: "Blog", url: `${defaultUrl}/blog` },
+    { name: post.title, url: `${defaultUrl}/blog/${post.slug}` },
   ]);
 
   return (
@@ -77,7 +79,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           {/* Back to Blog */}
           <Link
             href="/blog"
-            className="mb-8 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-muted-foreground transition-colors hover:text-foreground"
+            className="mb-8 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-muted-foreground transition-colors hover:text-foreground font-mono"
           >
             <ArrowLeft className="h-4 w-4" />
             Back to Insights
@@ -101,7 +103,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <p className="mb-8 text-xl text-muted-foreground leading-relaxed">{post.description}</p>
 
             {/* Meta */}
-            <div className="flex flex-wrap items-center gap-6 text-sm text-muted-foreground uppercase tracking-widest font-medium">
+            <div className="flex flex-wrap items-center gap-6 text-sm text-muted-foreground uppercase tracking-widest font-medium font-mono">
               <div className="flex items-center gap-2">
                 <span className="text-foreground">{post.author}</span>
               </div>
@@ -146,16 +148,16 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
 
           {/* CTA Section */}
-          <div className="mt-24 border border-border bg-secondary/30 p-12 text-center">
-            <h2 className="mb-6 text-3xl font-bold text-foreground uppercase tracking-tight">Ready to build?</h2>
-            <p className="mb-8 text-muted-foreground max-w-2xl mx-auto">
-              Let&apos;s discuss how I can help you ship faster and scale smarter.
+          <div className="mt-24 border border-border bg-secondary/30 p-12 text-center rounded-none">
+            <h2 className="mb-6 text-3xl font-bold text-foreground uppercase tracking-tight font-sans">Ready to scale?</h2>
+            <p className="mb-8 text-muted-foreground max-w-2xl mx-auto font-mono text-sm leading-relaxed">
+              Let&apos;s discuss how I can help you scale your audience and optimize your Meta advertising returns.
             </p>
             <Link
-              href="https://cal.com/izzydevbuild/30min"
+              href="https://calendly.com/amosfridayogb/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-foreground text-background px-10 py-4 font-bold uppercase tracking-widest transition-all duration-300 hover:bg-muted-foreground hover:text-white"
+              className="inline-block bg-foreground text-background px-10 py-4 font-bold uppercase tracking-widest transition-all duration-300 hover:bg-accent hover:text-background font-mono rounded-none"
             >
               Schedule a Call
             </Link>

@@ -3,7 +3,7 @@ import { getAllPosts } from "@/lib/blog";
 import { caseStudies } from "@/constants";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.michealifeanyi.com";
+  const baseUrl = "https://amos-friday-ogbonna.vercel.app";
 
   const blogPosts = getAllPosts().map((post) => ({
     url: `${baseUrl}/insights/${post.slug}`,

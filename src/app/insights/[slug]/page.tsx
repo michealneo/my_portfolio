@@ -13,6 +13,8 @@ interface InsightPostPageProps {
     }>;
 }
 
+const defaultUrl = "https://amos-friday-ogbonna.vercel.app";
+
 export async function generateStaticParams() {
     const posts = getAllPosts();
     return posts.map((post) => ({
@@ -29,7 +31,7 @@ export async function generateMetadata({ params }: InsightPostPageProps): Promis
     }
 
     return {
-        title: `${post.title} | Micheal Ifeanyi — AI Automation Agency`,
+        title: `${post.title} | Amos Friday Ogbonna — Performance & Video Specialist`,
         description: post.description,
         openGraph: {
             title: post.title,
@@ -37,16 +39,16 @@ export async function generateMetadata({ params }: InsightPostPageProps): Promis
             type: "article",
             publishedTime: post.date,
             authors: [post.author],
-            images: post.image ? [post.image] : ["https://www.michealifeanyi.com/og-image.png"],
+            images: post.image ? [post.image] : [`${defaultUrl}/og-image.png`],
         },
         twitter: {
             card: "summary_large_image",
             title: post.title,
             description: post.description,
-            images: post.image ? [post.image] : ["https://www.michealifeanyi.com/og-image.png"],
+            images: post.image ? [post.image] : [`${defaultUrl}/og-image.png`],
         },
         alternates: {
-            canonical: `https://www.michealifeanyi.com/insights/${slug}`,
+            canonical: `${defaultUrl}/insights/${slug}`,
         },
     };
 }
@@ -61,9 +63,9 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
 
     const articleSchema = generateArticleSchema(post);
     const breadcrumbSchema = generateBreadcrumbSchema([
-        { name: "Home", url: "https://www.michealifeanyi.com" },
-        { name: "Insights", url: "https://www.michealifeanyi.com/insights" },
-        { name: post.title, url: `https://www.michealifeanyi.com/insights/${post.slug}` },
+        { name: "Home", url: defaultUrl },
+        { name: "Insights", url: `${defaultUrl}/insights` },
+        { name: post.title, url: `${defaultUrl}/insights/${post.slug}` },
     ]);
 
     return (
@@ -75,7 +77,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
                     {/* Back */}
                     <Link
                         href="/insights"
-                        className="mb-8 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-swiss-gray transition-colors hover:text-swiss-platinum"
+                        className="mb-8 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-swiss-gray transition-colors hover:text-swiss-platinum font-mono"
                     >
                         <ArrowLeft className="h-4 w-4" />
                         Back to Insights
@@ -132,7 +134,7 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
 
                     {/* Image */}
                     {post.image && (
-                        <div className="relative mb-16 aspect-video overflow-hidden rounded-lg border border-swiss-border bg-swiss-stone">
+                        <div className="relative mb-16 aspect-video overflow-hidden rounded-none border border-swiss-border bg-swiss-stone">
                             <Image src={post.image} alt={post.title} fill className="object-cover" />
                         </div>
                     )}
@@ -143,16 +145,16 @@ export default async function InsightPostPage({ params }: InsightPostPageProps) 
                     </div>
 
                     {/* CTA */}
-                    <div className="mt-24 border border-swiss-border bg-swiss-charcoal rounded-xl p-12 text-center">
-                        <h2 className="mb-4 text-3xl font-bold text-swiss-platinum tracking-tight">
-                            Want to automate this?
+                    <div className="mt-24 border border-swiss-border bg-swiss-charcoal rounded-none p-12 text-center">
+                        <h2 className="mb-4 text-3xl font-bold text-swiss-platinum tracking-tight uppercase font-sans">
+                            Ready to scale your audience?
                         </h2>
-                        <p className="mb-8 text-swiss-gray max-w-2xl mx-auto">
-                            Let&apos;s discuss how we can build this automation for your business.
+                        <p className="mb-8 text-swiss-gray max-w-2xl mx-auto font-mono">
+                            Let&apos;s discuss how we can build a high-frequency custom growth strategy for your business.
                         </p>
                         <Link
                             href="/#contact"
-                            className="inline-block bg-foreground text-background px-10 py-4 font-bold uppercase tracking-widest rounded-full transition-all duration-300 hover:scale-105"
+                            className="inline-block bg-foreground text-background px-10 py-4 font-bold uppercase tracking-widest rounded-none font-mono transition-all duration-300 hover:scale-105"
                         >
                             Book Strategy Call
                         </Link>

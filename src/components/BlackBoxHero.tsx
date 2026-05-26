@@ -189,9 +189,9 @@ export default function BlackBoxHero() {
             variants={textVariants}
             className="absolute inset-0 flex flex-col items-center justify-center text-center px-6"
           >
-            <p className="text-xs md:text-sm text-accent tracking-[0.3em] uppercase mb-4 font-mono">[ Independent AI Engineer ]</p>
-            <h1 className="text-5xl md:text-7xl lg:text-9xl font-bold text-foreground tracking-tighter uppercase font-sans">MICHEAL IFEANYI</h1>
-            <p className="mt-4 text-lg md:text-xl text-swiss-gray max-w-2xl leading-relaxed font-mono">Architecting autonomous pipelines & robust billing engines that scale operations automatically.</p>
+            <p className="text-xs md:text-sm text-accent tracking-[0.3em] uppercase mb-4 font-mono">[ DIGITAL CONTENT CREATOR ]</p>
+            <h1 className="text-5xl md:text-7xl lg:text-9xl font-bold text-foreground tracking-tighter uppercase font-sans">AMOS FRIDAY OGBONNA</h1>
+            <p className="mt-4 text-lg md:text-xl text-swiss-gray max-w-2xl leading-relaxed font-mono">I build high-frequency video content and scalable Meta ad campaigns that drive global audience growth and engagement.</p>
           </motion.div>
 
           {/* Section 2: Engineering - LEFT */}

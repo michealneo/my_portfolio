@@ -15,7 +15,7 @@ import { faqs } from "@/constants";
 export default function Home() {
   return (
     <>
-      <PageSchemas services={["mvp", "automation"]} faqs={faqs} />
+      <PageSchemas services={["growth", "ads", "video"]} faqs={faqs} />
       <main>
         <BlackBoxHero />
 

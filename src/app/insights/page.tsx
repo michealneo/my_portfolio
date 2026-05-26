@@ -6,11 +6,11 @@ import Image from "next/image";
 import { generatePageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = generatePageMetadata({
-    title: "Technical Insights | Micheal Ifeanyi — AI Automation Agency",
+    title: "Performance & Video Insights | Amos Friday Ogbonna",
     description:
-        "Practical insights on AI automation, n8n workflows, RAG pipelines, and building production AI systems. Learn from real projects.",
-    keywords: ["AI automation insights", "n8n tutorials", "workflow automation guides", "RAG pipeline guides"],
-    canonical: "https://www.michealifeanyi.com/insights",
+        "Practical guides and insights on social media growth, high-frequency video production, and profitable Meta advertising campaigns. Learn from live channels and ad sets.",
+    keywords: ["social media growth", "Meta ads scaling", "video production workflows", "audience retention guides"],
+    canonical: "https://amos-friday-ogbonna.vercel.app/insights",
 });
 
 export default function InsightsPage() {
@@ -28,11 +28,11 @@ export default function InsightsPage() {
                             Knowledge Base
                         </p>
                         <h1 className="text-5xl md:text-7xl font-bold text-swiss-platinum tracking-tight">
-                            Technical Insights
+                            Performance Insights
                         </h1>
-                        <p className="mt-6 text-lg md:text-xl text-swiss-gray max-w-2xl leading-relaxed">
-                            Practical guides on AI automation, n8n workflows, and building
-                            production AI systems. Lessons from real client projects.
+                        <p className="mt-6 text-lg md:text-xl text-swiss-gray max-w-2xl leading-relaxed font-mono">
+                            Practical guides and insights on social media growth, Meta ad scaling,
+                            and high-frequency video production workflows. Lessons from live channels.
                         </p>
                     </div>
 
